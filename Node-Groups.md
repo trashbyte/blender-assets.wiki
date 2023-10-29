@@ -50,6 +50,8 @@ Some of these node groups only exist because Blender 3.6 doesn't support texture
 
 ## Patterns and Generators
 
+I added a single test card pattern for the Old CRT 01 model, and then I went ahead and added the rest on a whim. I don't know if anyone will ever have any use for these.
+
 <table><thead><th>Name</th><th>Preview</th><th></th><th>Name</th><th>Preview</th></thead><tbody>
 
 <tr>
