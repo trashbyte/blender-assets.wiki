@@ -56,13 +56,63 @@ Currently all of these HDRIs are from Poly Haven.
 </tr>
 
 <tr>
+  <td>Boiler Room</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/36f384c8-55a9-4c50-baf8-c2c859a45257" height="240px"/></td>
+</tr>
+
+<tr>
   <td>Brown Photo Studio 07</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/c7ebea05-d9cf-40f1-97c2-ee0b62bb1249" height="240px"/></td>
 </tr>
 
 <tr>
+  <td>Cave Wall</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/00451622-b037-420b-ae40-eaf25ff0e7ce" height="240px"/></td>
+</tr>
+
+<tr>
+  <td>Cayley Interior</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/5bb41cb8-25a7-4086-87e5-8329edcd9239" height="240px"/></td>
+</tr>
+
+<tr>
+  <td>Christmas Photo Studio 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/7ba57d3d-c0b8-4956-85f0-0fbe53f12e12" height="240px"/></td>
+</tr>
+
+<tr>
+  <td>Cinema Lobby</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/cf229c11-e27a-491a-a701-d947fee49742" height="240px"/></td>
+</tr>
+
+<tr>
+  <td>Colorful Studio</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/0dec8c2a-2e98-4e12-94e3-d8859809dc50" height="240px"/></td>
+</tr>
+
+<tr>
+  <td>Comfy Cafe</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/748cf027-cd69-4c6a-bcd7-6a5fd0da4f5c" height="240px"/></td>
+</tr>
+
+<tr>
+  <td>Cyclorama Hard Light</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/e32f6b1d-2e1f-49af-a359-c2d9aa7075d9" height="240px"/></td>
+</tr>
+
+<tr>
   <td>Gamrig</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/35f65f91-6f2e-49bc-a94c-e76223f48800" height="240px"/></td>
+</tr>
+
+<tr>
+  <td>Kloofendal 28d Misty (Pure Sky)</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/8f93f3e5-14e6-41e5-bf93-cdd99ccb8f1d" height="240px"/></td>
+</tr>
+
+<tr>
+  <td>Kloofendal Misty Morning (Pure Sky)</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/2ec94570-d225-458c-9d88-81f9ebe6e82b" height="240px"/></td>
 </tr>
 
 <tr>
@@ -73,6 +123,26 @@ Currently all of these HDRIs are from Poly Haven.
 <tr>
   <td>Royal Esplanade</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/aeec6dc3-09ab-48c2-a37f-61da4aa197a5" height="240px"/></td>
+</tr>
+
+<tr>
+  <td>Small Empty Room 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/b8a28ae9-480d-4e4d-a820-e74c8119b6f1" height="240px"/></td>
+</tr>
+
+<tr>
+  <td>Syferfontein 1d Clear (Pure Sky)</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/5b8684fa-6f67-4d98-baba-283e6566bf61" height="240px"/></td>
+</tr>
+
+<tr>
+  <td>Syferfontein 18d Clear (Pure Sky)</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/b67851b5-c732-4f1f-a875-db589bce666a" height="240px"/></td>
+</tr>
+
+<tr>
+  <td>Table Mountain 02 (Pure Sky)</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/2aed787a-11a6-4da7-abe2-a7ba6bb1452a" height="240px"/></td>
 </tr>
 
 </tbody></table>
