@@ -1,7 +1,3 @@
-Not many of these here yet, but I'm workin' on it!
-
----
-
 ## Electronics
 
 <table><thead><tr><th>Name</th><th>Preview</th><th></th><th>Name</th><th>Preview</th></tr></thead><tbody>
