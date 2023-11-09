@@ -1,3 +1,49 @@
+## Ceramics
+
+<table><thead><tr><th>Name</th><th>Preview</th><th></th><th>Name</th><th>Preview</th></tr></thead><tbody>
+
+<tr>
+  <td>Porcelain 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/163146eb-d797-45b8-8312-114c2136a91d" width="240px"/></td>
+<td></td>
+  <td>Porcelain 01 No Subsurf</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/30225610-ae92-454e-85a4-05f3e64c26d7" width="240px"/></td>
+</tr>
+
+</tbody></table>
+
+## Misc
+
+### Glass
+
+<table><thead><tr><th>Name</th><th>Preview</th><th></th><th>Name</th><th>Preview</th></tr></thead><tbody>
+
+<tr>
+  <td>Glass 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/5ec6e79d-595b-4b83-b11b-7ac1ca6328fb" width="240px"/></td>
+<td></td>
+  <td>Glass ArchVis Facade Transmission</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/dcb4e054-7ce4-42c5-bc92-59f03af98259" width="240px"/></td>
+</tr>
+<tr>
+  <td>Glass ArchVis Facade Transmission Distortion</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/b6ef06e4-06c0-47c0-8920-c83e5c2952b8" width="240px"/></td>
+<td></td>
+  <td>Glass ArchVis Facade Transparent</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/96971f1f-76cf-4467-9e02-4174594218f0" width="240px"/></td>
+</tr>
+<tr>
+  <td>Glass Fast Aberration</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/10590d76-1f21-41f7-bc99-7834ebbd570e" width="240px"/></td>
+<td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+</tbody></table>
+
+---
+
 ## Stone
 
 ### Processed
@@ -45,6 +91,13 @@
   <td>Walnut 01 Clearcoat</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/cbfe14e4-c650-4e8f-91e5-c97775266795" width="240px"/></td>
 <td></td>
+  <td>Wood 028</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/4101d50e-940d-4880-87ab-7128381aa197" width="240px"/></td>
+</tr>
+<tr>
+  <td>Wood 028 Displacement</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/0b729187-de15-48eb-9dad-06fa2051fcc4" width="240px"/></td>
+<td></td>
   <td>Wood Sanded 01</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/c627bffc-2046-4287-97c9-eec1c07364fe" width="240px"/></td>
 </tr>
@@ -55,6 +108,7 @@
   <td>Wood Tabletop 01</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/66605d8a-947a-4a9a-9375-6186f8176626" width="240px"/></td>
 </tr>
+
 
 </tbody></table>
 
@@ -170,39 +224,46 @@
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/b0c51a8d-0e5e-4d45-9cf8-0f725c7da3e6" width="240px"/></td>
 </tr>
 <tr>
+  <td>Stainless Steel Brushed Heavy Scratches</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/f40a5305-d4b7-4f60-b8d1-25907234f979" width="240px"/></td>
+<td></td>
   <td>Stainless Steel Smooth</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/a839945e-d0cd-4581-a032-df82ab16da7f" width="240px"/></td>
-<td></td>
+</tr>
+<tr>
   <td>Steel Galvanized</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/f40c3bb8-436a-46ab-a798-1a9440b1f2d7" width="240px"/></td>
-</tr>
-<tr>
+<td></td>
   <td>Steel Molten</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/63dc99b4-b90c-452d-a8ec-1ddd4a688581" width="240px"/></td>
-<td></td>
+</tr>
+<tr>
   <td>Steel Red Hot</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/bb98d3f8-4354-499a-bce3-ce0474cec6ed" width="240px"/></td>
-</tr>
-<tr>
+<td></td>
   <td>Steel Yellow Hot</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/3aaae2b2-7e52-49c1-b265-539974c14d8c" width="240px"/></td>
-<td></td>
+</tr>
+<tr>
   <td>Sterling Silver</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/013307d6-b5ad-402d-bdab-f663f58daf27" width="240px"/></td>
-</tr>
-<tr>
+<td></td>
   <td>Titanium</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/9b6dfb5d-79d8-4f3a-8e15-a3fa29bbec3b" width="240px"/></td>
-<td></td>
-  <td>White Gold</td>
-  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/ded9e699-d74b-4d1a-a138-19a9ffb2e7fe" width="240px"/></td>
 </tr>
 <tr>
+  <td>White Gold</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/ded9e699-d74b-4d1a-a138-19a9ffb2e7fe" width="240px"/></td>
+<td></td>
   <td>Wrought Iron</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/a44a4d5e-3dfb-43f6-b9b1-2f5eb537aa32" width="240px"/></td>
-<td></td>
+</tr>
+<tr>
   <td>Wrought Iron Displacement</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/5614f444-1264-4734-b311-37caec041b94" width="240px"/></td>
+<td></td>
+  <td></td>
+  <td></td>
 </tr>
 
 </tbody></table>
