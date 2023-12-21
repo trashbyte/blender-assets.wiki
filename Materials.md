@@ -51,6 +51,34 @@
 <table><thead><tr><th>Name</th><th>Preview</th><th></th><th>Name</th><th>Preview</th></tr></thead><tbody>
 
 <tr>
+  <td>Concrete Tiles 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/205684e4-2530-4015-a9be-2bb556f028fc" width="240px"/></td>
+<td></td>
+  <td>Concrete Tiles 02</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/5cb43f83-c66e-4642-8e75-64e26ee9ffaa" width="240px"/></td>
+</tr>
+<tr>
+  <td>Concrete Tiles 03</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/f94c0eaa-5ad6-493e-9d50-975b1fe6096a" width="240px"/></td>
+<td></td>
+  <td>Concrete Tiles 04</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/d27ac5d0-1714-46a5-93b4-3a3024b05be7" width="240px"/></td>
+</tr>
+<tr>
+  <td>Concrete Tiles 04 Displacement</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/81e171f3-8c42-4ab3-ba4c-bebc4eb26452" width="240px"/></td>
+<td></td>
+  <td>Concrete Tiles 05</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/cd83cf49-9a46-4ac9-8cc7-a39f605cb7bc" width="240px"/></td>
+</tr>
+<tr>
+  <td>Concrete Tiles 05 Displacement</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/2e3e965b-a58b-4e04-92d5-6678fc7b6681" width="240px"/></td>
+<td></td>
+  <td>Concrete Tiles 06</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/2e5e25ed-f49b-477b-a7ca-09f174a20fcf" width="240px"/></td>
+</tr>
+<tr>
   <td>Marble Countertop 01</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/6e354b32-2d77-4e16-ae25-08e8ca9ea8c2" width="240px"/></td>
 <td></td>
@@ -60,6 +88,22 @@
 <tr>
   <td>Procedural Dark Granite Countertop</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/2ef90534-ee07-4bb4-8b72-d65402983e50" width="240px"/></td>
+<td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+</tbody></table>
+
+---
+
+## Textiles
+
+<table><thead><tr><th>Name</th><th>Preview</th><th></th><th>Name</th><th>Preview</th></tr></thead><tbody>
+
+<tr>
+  <td>Upholstery 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/c8146723-d96e-484a-8111-fb77f7ece816" width="240px"/></td>
 <td></td>
   <td></td>
   <td></td>
@@ -98,15 +142,29 @@
   <td>Wood 028 Displacement</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/0b729187-de15-48eb-9dad-06fa2051fcc4" width="240px"/></td>
 <td></td>
-  <td>Wood Sanded 01</td>
-  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/c627bffc-2046-4287-97c9-eec1c07364fe" width="240px"/></td>
+  <td>Wood Painted 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/d8dc65bd-7db1-4cdf-8d57-677299a9515e" width="240px"/></td>
 </tr>
 <tr>
+  <td>Wood Parquet 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/6bf20df0-6e8a-4dec-89e3-addb849cafb2" width="240px"/></td>
+<td></td>
+  <td>Wood Parquet 01 Stained</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/7eebabd9-40fc-4eab-be93-50824ddab164" width="240px"/></td>
+</tr>
+<tr>
+  <td>Wood Sanded 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/c627bffc-2046-4287-97c9-eec1c07364fe" width="240px"/></td>
+<td></td>
   <td>Wood Table Worn</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/c9fd9585-489a-4cd1-883e-468dbd4c89ba" width="240px"/></td>
-<td></td>
+</tr>
+<tr>
   <td>Wood Tabletop 01</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/66605d8a-947a-4a9a-9375-6186f8176626" width="240px"/></td>
+<td></td>
+  <td></td>
+  <td></td>
 </tr>
 
 
