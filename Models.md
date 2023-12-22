@@ -142,6 +142,76 @@
 
 </tbody></table>
 
+### Tableware
+
+<table><thead><tr><th>Name</th><th>Preview</th><th></th><th>Name</th><th>Preview</th></tr></thead><tbody>
+
+<tr>
+  <td>Bowl 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/1236e4d2-089b-46d2-871f-1045f24e8995" height="240px"/></td>
+<td></td>
+  <td>Bowl Large 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/08f10424-afae-40ea-8f8c-4b3d3a02f4d6" height="240px"/></td>
+</tr>
+<tr>
+  <td>Bowl Large Squircle 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/57784e6b-1f94-4f65-9839-660f8a6bdb59" height="240px"/></td>
+<td></td>
+  <td>Bowl Lipped Oval 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/0de3bf52-f665-47fc-a5c8-5fcaabb82372" height="240px"/></td>
+</tr>
+<tr>
+  <td>Bowl Lipped Squircle 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/23aac9d8-08d7-48af-9d31-b198d22595e7" height="240px"/></td>
+<td></td>
+  <td>Bowl Shallow 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/fd9d7385-df3e-4ada-b824-d71567d67c61" height="240px"/></td>
+</tr>
+<tr>
+  <td>Bowl Tiny 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/3250ea37-3699-4416-b912-ea06bb48c5f1" height="240px"/></td>
+<td></td>
+  <td>Bowl Tiny 02</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/aef0f1c1-6128-4029-b3b7-595af0429721" height="240px"/></td>
+</tr>
+<tr>
+  <td>Plate Concave Round 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/b99ad59b-4af5-4aa5-bdf2-32c947cf1c17" height="240px"/></td>
+<td></td>
+  <td>Plate Concave Squircle 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/61e67112-644f-4698-8dfb-7d91d80a7b1b" height="240px"/></td>
+</tr>
+<tr>
+  <td>Plate Flat Round 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/576532f5-b973-442a-9a9e-32d7aaba78da" height="240px"/></td>
+<td></td>
+  <td>Plate Flat Round 02</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/7ac131dd-6cf9-410e-9f14-045ca0d9ca20" height="240px"/></td>
+</tr>
+<tr>
+  <td>Plate Flat Round 03</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/0f10d798-714c-43df-af92-e38fbffee1b5" height="240px"/></td>
+<td></td>
+  <td>Plate Flat Round 04</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/8476aab8-6fb6-4a20-894a-c16b61cfebf0" height="240px"/></td>
+</tr>
+<tr>
+  <td>Platter Oval 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/d8e27088-f6e9-4f09-9e21-b22086d4d35d" height="240px"/></td>
+<td></td>
+  <td>Platter Square 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/9f0329ba-5261-4ffe-a819-dc85e57c815c" height="240px"/></td>
+</tr>
+<tr>
+  <td>Platter Square 02</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/7afaf82d-3ab8-4cdf-903f-942b55698cde" height="240px"/></td>
+<td></td>
+  <td>Teapot 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/6145a99f-210b-47e1-a2a5-dc61dc7814af" height="240px"/></td>
+</tr>
+
+</tbody></table>
+
 ---
 
 ## Furniture
@@ -152,12 +222,35 @@
   <td>Center Table</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/f41d9120-56d2-47f3-b023-2ab361c45451" height="240px"/></td>
 <td></td>
+  <td>Dining Chair 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/06b780b4-e2e3-49dc-8494-6ad9e5c70660" height="240px"/></td>
+</tr>
+<tr>
+  <td>Dining Table 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/370bafbb-4e82-4867-b288-1b4aca23e993" height="240px"/></td>
+<td></td>
   <td>Marble Dining Table</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/b6d66eac-a471-4f2f-b14e-adeb4be342ae" height="240px"/></td>
 </tr>
 <tr>
   <td>Tripod Table</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/ef4682f9-b8d2-4526-8088-1a6962d00db0" height="240px"/></td>
+<td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+</tbody></table>
+
+---
+
+## Lighting
+
+<table><thead><tr><th>Name</th><th>Preview</th><th></th><th>Name</th><th>Preview</th></tr></thead><tbody>
+
+<tr>
+  <td>Light Bar 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/a8a5557b-ea25-4803-9983-2f988c8c4de6" height="240px"/></td>
 <td></td>
   <td></td>
   <td></td>
@@ -190,6 +283,22 @@
 <tr>
   <td>Potted Plant 05</td>
   <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/88b77f71-155b-4430-94c9-4793c7da0ef7" height="240px"/></td>
+<td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+</tbody></table>
+
+---
+
+## Plumbing
+
+<table><thead><tr><th>Name</th><th>Preview</th><th></th><th>Name</th><th>Preview</th></tr></thead><tbody>
+
+<tr>
+  <td>Sink Faucet 01</td>
+  <td><img src="https://github.com/trashbyte/blender-assets/assets/11403053/f0cf97d7-e0ee-43dd-bcb0-0d2d0f2ef232" height="240px"/></td>
 <td></td>
   <td></td>
   <td></td>
